@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#21151f">
+<title>Barakallah fii umrik, Awa</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap');
+ :root{--ink:#f7edf0;--muted:#c8aeb8;--rose:#e7b7a2;--rose2:#d99a9e;--cream:#fff8f1;--line:#6d4d5d;--gold:#d9b77e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 50% 0%,#533348 0%,transparent 42%),radial-gradient(ellipse at 8% 85%,#3a2638 0%,transparent 38%),radial-gradient(ellipse at 95% 65%,#493044 0%,transparent 34%),linear-gradient(145deg,#17121c,#281a27 48%,#17141d);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(#e8c99b .65px,transparent .65px);background-size:23px 23px;mask-image:linear-gradient(to bottom,black,transparent 90%)}
+body:after{content:"";position:fixed;inset:14px;border:1px solid #d8b77c30;border-radius:18px;pointer-events:none;z-index:20}
+.floaties span{position:fixed;bottom:-70px;z-index:0;opacity:.35;animation:floatUp linear infinite;pointer-events:none;font-size:22px;color:#e8c99b}
+.floaties span:nth-child(1){left:7%;animation-duration:18s}.floaties span:nth-child(2){left:23%;animation-duration:23s;animation-delay:4s}.floaties span:nth-child(3){left:79%;animation-duration:20s;animation-delay:2s}.floaties span:nth-child(4){left:92%;animation-duration:25s;animation-delay:8s}
+@keyframes floatUp{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+main{position:relative;z-index:1;width:min(780px,92%);margin:auto;padding:42px 0 58px}
+.topline{text-align:center;color:#c7a88f;font-size:10px;letter-spacing:.32em;text-transform:uppercase;margin:5px 0 29px}
+.hero{text-align:center;margin-bottom:18px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:9px 17px;border:1px solid #d6b77a55;background:#ffffff08;border-radius:99px;color:#e2c79e;font-size:10px;letter-spacing:.18em;text-transform:uppercase;box-shadow:0 5px 25px #0002}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(49px,10vw,82px);line-height:.91;font-weight:600;letter-spacing:-.035em;margin:23px 0 14px;color:#fff7f0}
+h1 span{color:#e6c18f;font-style:italic}
+.subtitle{color:#c9b1ba;font-size:13px;line-height:1.8;margin:0;letter-spacing:.035em}
+.stage{display:grid;place-items:center;min-height:310px;margin:0 auto 20px;position:relative}
+.glow{position:absolute;width:300px;height:240px;border-radius:50%;background:#d5a4a9;filter:blur(85px);opacity:.2}
+.envelope-wrap{position:relative;cursor:pointer;outline:none;transition:transform .35s ease;filter:drop-shadow(0 22px 35px #0008)}
+.envelope-wrap:hover{transform:translateY(-7px) rotate(-1deg)}
+.envelope{width:min(320px,78vw);height:195px;position:relative;background:#b77e84;border-radius:7px 7px 12px 12px;overflow:visible;border:1px solid #e8c99b66}
+.env-back{position:absolute;inset:0;background:linear-gradient(145deg,#d4a5a0,#9e6578);border-radius:7px 7px 12px 12px}
+.env-paper{position:absolute;left:8%;width:84%;height:83%;bottom:8px;background:linear-gradient(145deg,#fffaf2,#f4e5d9);color:#4b303d;border-radius:5px;display:grid;place-items:center;text-align:center;padding:15px;transition:transform .8s cubic-bezier(.2,.8,.2,1);z-index:1;box-shadow:inset 0 0 0 1px #d9c3a6}
+.env-paper strong{font-family:'Cormorant Garamond',serif;font-size:31px;font-weight:700}
+.env-paper small{display:block;color:#9c7476;font-size:9px;letter-spacing:.2em;margin-top:7px}
+.env-front{position:absolute;inset:0;background:linear-gradient(145deg,#d6a4a0,#a9687d);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);z-index:3;border-radius:0 0 12px 12px}
+.env-flap{position:absolute;inset:0;background:linear-gradient(135deg,#efd0bd,#c98d91);clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .7s ease;z-index:4}
+.seal{position:absolute;z-index:5;left:50%;top:55%;transform:translate(-50%,-50%);width:45px;height:45px;border-radius:50%;background:linear-gradient(145deg,#f8e7ce,#d9b77e);border:1px solid #fff0cf;display:grid;place-items:center;color:#80515b;font-size:21px;box-shadow:0 3px 14px #6b3d4b55;transition:opacity .3s}
+.envelope-wrap.open .env-flap{transform:rotateX(180deg);z-index:0}.envelope-wrap.open .env-paper{transform:translateY(-105px);transition-delay:.35s}.envelope-wrap.open .seal{opacity:0}
+.tap{font-size:11px;color:#d2b49d;letter-spacing:.12em;margin-top:17px;animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.45}}
+.letter{display:none;opacity:0;transform:translateY(18px);background:linear-gradient(145deg,#fffaf4f7,#f7e9e1f5);color:#4e3943;border:1px solid #e6c99c;border-radius:5px;padding:clamp(24px,5vw,46px);box-shadow:0 25px 85px #0006,0 0 0 7px #d9b77e12;backdrop-filter:blur(12px);position:relative;overflow:hidden}
+.letter:before{content:"";position:absolute;inset:10px;border:1px solid #caa97865;pointer-events:none;border-radius:2px}
+.letter.show{display:block;animation:appear .8s .15s forwards}
+@keyframes appear{to{opacity:1;transform:translateY(0)}}
+.letter-kicker{text-align:center;color:#a77a70;text-transform:uppercase;letter-spacing:.25em;font-size:9px;margin-bottom:13px;position:relative}
+.letter h2{text-align:center;font-family:'Cormorant Garamond',serif;font-size:clamp(34px,6vw,47px);font-weight:700;margin:0 0 5px;color:#684454}
+.to{text-align:center;color:#987b7e;font-size:12px;margin:0 0 25px;line-height:1.7}
+.photo-frame{width:min(270px,80%);aspect-ratio:4/3;margin:0 auto 25px;border:7px solid #fffdf8;box-shadow:0 8px 24px #75535d22,0 0 0 1px #d8c19e;border-radius:3px;overflow:hidden;background:linear-gradient(135deg,#f5e3d8,#fff8f0);display:grid;place-items:center;color:#9b7778;text-align:center;font-size:12px}
+.photo-frame img{width:100%;height:100%;object-fit:cover;display:block}
+.message{font-size:13px;line-height:2;color:#624f55;position:relative}
+.message p{margin:0 0 16px}.message .opening{font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:700;color:#9c6572;text-align:center;margin-bottom:17px}
+.wish{text-align:center;font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:600;color:#986675;margin:27px 0 8px}
+.signature{text-align:center;color:#967a7c;font-size:11px;line-height:1.9;margin-top:22px}.signature b{color:#684454;font-weight:700}
+.media-divider{display:flex;align-items:center;gap:12px;color:#ad8c77;font-size:9px;letter-spacing:.2em;text-transform:uppercase;margin:29px 0 15px}.media-divider:before,.media-divider:after{content:"";height:1px;background:#d9c3a6;flex:1}
+.audio-card{background:#fffdf8b8;border:1px solid #e6d4bf;border-radius:12px;padding:15px 16px;margin:13px auto 0;max-width:430px;position:relative}
+.audio-title{font-family:'Cormorant Garamond',serif;font-size:19px;color:#76505e;text-align:center;margin:0 0 3px}.audio-subtitle{text-align:center;color:#a18a87;font-size:10px;margin:0 0 12px}
+.music-audio{display:none}.voice-audio audio{width:100%;height:38px;accent-color:#a66c7b}
+.music-note{text-align:center;font-size:10px;color:#9f8584;margin-top:8px}
+footer{text-align:center;color:#a88d8d;font-size:9px;letter-spacing:.18em;margin-top:34px}
+.replay{display:block;margin:23px auto 0;background:transparent;border:1px solid #c8a77c;color:#8e6670;border-radius:99px;padding:10px 18px;font:inherit;font-size:10px;letter-spacing:.06em;cursor:pointer;position:relative}.replay:hover{background:#f5e9df}
+.confetti{position:fixed;top:-20px;width:8px;height:12px;z-index:10;pointer-events:none;animation:fall 3.2s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+.rising-emoji{position:fixed;bottom:-55px;z-index:12;pointer-events:none;animation:riseAway linear forwards;filter:drop-shadow(0 3px 8px #0002)}
+@keyframes riseAway{0%{transform:translate3d(0,0,0) rotate(-12deg) scale(.75);opacity:0}12%{opacity:.9}80%{opacity:.75}100%{transform:translate3d(var(--drift),-115vh,0) rotate(28deg) scale(1.25);opacity:0}}
+@media(max-width:520px){main{padding-top:32px}.stage{min-height:270px}.envelope{height:170px}.letter{border-radius:4px}.message{font-size:12.5px}body:after{inset:7px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="floaties" aria-hidden="true"><span>✦</span><span>✧</span><span>❀</span><span>✧</span></div>
+<main>
+  <div class="topline">a little birthday page · 2026</div>
+  <header class="hero">
+    <div class="eyebrow">✧ a special day for someone special ✧</div>
+    <h1>Happy Birthday,<br><span>Awaaa!</span> 🎂</h1>
+    <p class="subtitle">A little reminder that today deserves to be celebrated. 🤍</p>
+  </header>
+
+  <section class="stage" aria-label="Birthday envelope">
+    <div class="glow"></div>
+    <div class="envelope-wrap" id="envelope" role="button" tabindex="0" aria-label="Buka surat ulang tahun">
+      <div class="envelope">
+        <div class="env-back"></div>
+        <div class="env-paper"><div><strong>For Awa 🤍</strong><small>OPEN YOUR LETTER</small></div></div>
+        <div class="env-front"></div>
+        <div class="env-flap"></div>
+        <div class="seal">✦</div>
+      </div>
+    </div>
+    <div class="tap" id="tapText">tap to open your letter ✦</div>
+  </section>
+
+  <article class="letter" id="letter">
+    <div class="letter-kicker">✦ a birthday letter ✦</div>
+    <h2>Barakallah fii umrik!</h2>
+    <p class="to">To: Salwa Aulia<br>sahabat sehidup semokadku yang sudah jarang komunikasi bareng</p>
+
+    <!-- GANTI foto-awa.jpg dengan nama file foto yang kamu masukkan -->
+    <div class="photo-frame">
+      <img src="foto-awa.jpg" alt="Foto Awa" onerror="this.style.display='none';this.parentElement.innerHTML='✿<br>your favorite photo goes here<br><small>replace with foto-awa.jpg</small>';">
+    </div>
+
+    <div class="message">
+      <p class="opening">Happiest birthday, Awaaa! 🎀</p>
+      <p>Barakallah fii umrik, Waaa! Another year, another chapter, and another reason to celebrate you. Semoga di umur yang baru ini, Allah selalu kasih kamu kesehatan, kebahagiaan, dan hati yang tenang dalam menjalani apa pun.</p>
+      <p>Semoga semua hal baik yang sedang kamu usahakan perlahan menemukan jalannya. Dilancarkan rezekinya, dimudahkan setiap urusannya, dikelilingi orang-orang baik, dan satu per satu impian yang kamu simpan bisa jadi kenyataan.</p>
+      <p>Jangan lupa buat bangga sama diri sendiri atas semua hal yang sudah berhasil kamu lewati. Keep growing, keep shining, and please never stop being the kind and wonderful person you are. Semoga kamu selalu punya banyak alasan untuk tersenyum dan bahagia, hari ini maupun hari-hari berikutnya.</p>
+      <p>Pokoknya, wishing you nothing but the best, Awaaa! Enjoy your day to the fullest. You deserve all the good things coming your way. 🤍</p>
+    </div>
+
+    <div class="wish">With lots of good wishes,</div>
+    <div class="signature">from someone who wishes you all the best,<br><b>Muhamad Hanafi (Jelgab BM BCh)</b></div>
+
+    <!-- Musik diputar otomatis saat amplop dibuka; tidak ada pemutar yang ditampilkan. -->
+    <audio id="birthdayMusic" class="music-audio" loop preload="none">
+      <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="media-divider">one more little surprise</div>
+    <!-- Samsung Voice Recorder umumnya menyimpan rekaman sebagai .m4a; ganti nama file bila berbeda -->
+    <div class="audio-card voice-audio">
+      <p class="audio-title">A voice note from me</p>
+      <p class="audio-subtitle">Open this one when you're ready to hear something from me.</p>
+      <audio id="voiceNote" controls preload="none">
+        <source src="voice-note.m4a" type="audio/mp4">
+        Browser kamu tidak mendukung audio.
+      </audio>
+    </div>
+    <button class="replay" id="replay">↻ read the letter again</button>
+  </article>
+
+  <footer>MADE ESPECIALLY FOR AWA · BUMN GROUP · 2026</footer>
+</main>
+<script>
+const envelope=document.getElementById('envelope');
+const letter=document.getElementById('letter');
+const tapText=document.getElementById('tapText');
+const birthdayMusic=document.getElementById('birthdayMusic');
+let opened=false;
+function confetti(){
+  const symbols=['✦','✧','•','❀','✷'];
+  for(let i=0;i<42;i++){
+    const el=document.createElement('span');el.className='confetti';
+    el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    el.style.left=Math.random()*100+'vw';
+    el.style.color=['#d7b77e','#e4aebb','#d6a0a5','#f4dfc4'][Math.floor(Math.random()*4)];
+    el.style.fontSize=(10+Math.random()*13)+'px';el.style.animationDelay=(Math.random()*.7)+'s';
+    document.body.appendChild(el);setTimeout(()=>el.remove(),4300);
+  }
+}
+function risingEmojis(){
+  const emojis=['✨','🌷','🦋','🌸','💫','🕊️','✦','🌼','🎈','✧'];
+  let count=0;
+  const timer=setInterval(()=>{
+    for(let j=0;j<2;j++){
+      const el=document.createElement('span');el.className='rising-emoji';
+      el.textContent=emojis[Math.floor(Math.random()*emojis.length)];
+      el.style.left=(Math.random()*96+2)+'vw';
+      el.style.fontSize=(17+Math.random()*19)+'px';
+      el.style.setProperty('--drift',(Math.random()*130-65)+'px');
+      el.style.animationDuration=(6+Math.random()*5)+'s';
+      document.body.appendChild(el);setTimeout(()=>el.remove(),11500);
+    }
+    count++;if(count>=15)clearInterval(timer);
+  },420);
+}
+function openLetter(){
+  if(opened)return;
+  opened=true;
+  // Dipanggil langsung dari tap amplop agar browser mengizinkan autoplay setelah interaksi pengguna.
+  birthdayMusic.volume=0.72;
+  const musicPromise=birthdayMusic.play();
+  if(musicPromise && typeof musicPromise.catch==='function')musicPromise.catch(()=>{
+    tapText.textContent='Surat terbuka. Musik mungkin perlu dimulai manual dari browser.';
+  });
+  envelope.classList.add('open');
+  tapText.textContent='a little surprise for you ✦';
+  risingEmojis();
+  setTimeout(()=>{
+    letter.style.display='block';letter.classList.add('show');confetti();
+    setTimeout(()=>letter.scrollIntoView({behavior:'smooth',block:'start'}),250);
+  },650);
+}
+envelope.addEventListener('click',openLetter);
+envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}});
+document.getElementById('replay').addEventListener('click',()=>{
+  birthdayMusic.pause();birthdayMusic.currentTime=0;
+  letter.classList.remove('show');letter.style.display='none';
+  envelope.classList.remove('open');opened=false;
+  tapText.textContent='tap to open your letter ✦';
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+</script>
+</body>
+</html>
